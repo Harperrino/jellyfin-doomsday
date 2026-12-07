@@ -6,6 +6,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.0.1.0",
+        "changelog": "Seven MCU titles that were missing from the map. \ud83d\udfe2\n\n### Added\n- **VisionQuest**, which introduces Jocasta and Paladin\n- **Daredevil: Born Again** season 2\n- **The Punisher: One Last Kill**\n- **What If...?** seasons 2 and 3, with Kahhori's debut\n- **Eyes of Wakanda** and **Marvel Zombies**\n\nThey're in the release and chronological routes. *Road to Doomsday* is unchanged.\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin. New install? See the [README](https://github.com/tjklint/jellyfin-doomsday#install).",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v1.0.1/doomsday_1.0.1.0.zip",
+        "checksum": "e19d5605f268b52034a25d08bdd48827",
+        "timestamp": "2026-12-07T03:54:25Z"
+      },
+      {
         "version": "1.0.0.0",
         "changelog": "The road to *Avengers: Doomsday*, in your Jellyfin. \ud83d\udfe2\n\n![Doomsday](https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/main/docs/media/demo.gif)\n\n### Highlights\n- **The MCU as a road map**: 55 titles in three routes (release order, chronological, and *Road to Doomsday*, the 20 essentials), grouped into phases.\n- **Your real progress**: watched titles light up from your Jellyfin history on any client. Titles you don't own show as locked, grayscale posters.\n- **Characters you've met**: 119 hand-curated debuts, in colour once you've seen them, and Doctor Doom waiting at the end.\n- **One-click playlists**: save a route as a native Jellyfin playlist that plays in order in every Jellyfin app.\n- **A countdown** to Dec 18, 2026.\n- **Feels built in**: a Doomsday button in Jellyfin's header and an in-app page, with the optional File Transformation and Plugin Pages plugins.\n\n### Install\nRequires **Jellyfin 12.4+**. In *Dashboard \u2192 Plugins \u2192 Repositories*, add\n\n```\nhttps://raw.githubusercontent.com/tjklint/jellyfin-doomsday/gh-pages/manifest.json\n```\n\nthen install **Doomsday** from the catalog and restart. Or unzip the attached `doomsday_1.0.0.0.zip` into `<config>/plugins/Doomsday/` and restart.\n\nOpen `https://<your-jellyfin>/Doomsday/`, or use the header button.",
         "targetAbi": "12.4.0.0",
