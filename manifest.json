@@ -6,6 +6,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "2.0.2.0",
+        "changelog": "One more fix for servers behind Cloudflare or another CDN.\n\n### Fixed\n- **Header buttons stuck on an old version.** Cloudflare's *Browser Cache TTL* setting can tell browsers to keep Doomsday's header script for hours, even though Jellyfin asks them not to. After an update or a change to the header buttons, the buttons could misbehave until that cache ran out. The script's address now changes with each update and each button change, so browsers always fetch the current one.\n\nTip for Cloudflare users: setting *Caching \u2192 Configuration \u2192 Browser Cache TTL* to **Respect Existing Headers** keeps Cloudflare from doing this to the rest of Jellyfin's web app too.\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.2/doomsday_2.0.2.0.zip",
+        "checksum": "8542c64249f90e91f866d9c203be5616",
+        "timestamp": "2026-12-08T02:39:24Z"
+      },
+      {
         "version": "2.0.1.0",
         "changelog": "A quick fix for something reported right after v2.0.0.\n\n### Fixed\n- **\"Page not found\" from the Doomsday buttons.** With Plugin Pages installed, clicking the Doomsday header button or menu link could show Jellyfin's *Page not found*, while going to `/Doomsday/` directly worked.\n  - **Why:** Plugin Pages adds its page by patching part of Jellyfin's web app. A browser, or a proxy like Cloudflare, can keep running an older copy from before that patch, so Jellyfin doesn't recognise the page yet.\n  - **Now:** when that happens, Doomsday opens its own page instead, on the franchise you clicked, and links there for the rest of your session.\n\nIf you see it, a hard refresh (Ctrl+Shift+R, or clearing the Jellyfin app's cache) also brings the in-app page back. If you just installed Plugin Pages or File Transformation, restart Jellyfin once too.\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
         "targetAbi": "12.4.0.0",
