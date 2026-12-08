@@ -10,8 +10,8 @@
         "changelog": "A quick fix for something reported right after v2.0.0.\n\n### Fixed\n- **\"Page not found\" from the Doomsday buttons.** With Plugin Pages installed, clicking the Doomsday header button or menu link could show Jellyfin's *Page not found*, while going to `/Doomsday/` directly worked.\n  - **Why:** Plugin Pages adds its page by patching part of Jellyfin's web app. A browser, or a proxy like Cloudflare, can keep running an older copy from before that patch, so Jellyfin doesn't recognise the page yet.\n  - **Now:** when that happens, Doomsday opens its own page instead, on the franchise you clicked, and links there for the rest of your session.\n\nIf you see it, a hard refresh (Ctrl+Shift+R, or clearing the Jellyfin app's cache) also brings the in-app page back. If you just installed Plugin Pages or File Transformation, restart Jellyfin once too.\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.1/doomsday_2.0.1.0.zip",
-        "checksum": "ad4a0617ba054b65c4afaf5787ba6e41",
-        "timestamp": "2026-12-08T02:29:17Z"
+        "checksum": "02aba6f87b2801e9160b3c188c7b1108",
+        "timestamp": "2026-12-08T02:29:54Z"
       },
       {
         "version": "2.0.0.0",
