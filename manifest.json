@@ -10,8 +10,8 @@
         "changelog": "One more fix for servers behind Cloudflare or another CDN.\n\n### Fixed\n- **Header buttons stuck on an old version.** Cloudflare's *Browser Cache TTL* setting can tell browsers to keep Doomsday's header script for hours, even though Jellyfin asks them not to. After an update or a change to the header buttons, the buttons could misbehave until that cache ran out. The script's address now changes with each update and each button change, so browsers always fetch the current one.\n\nTip for Cloudflare users: setting *Caching \u2192 Configuration \u2192 Browser Cache TTL* to **Respect Existing Headers** keeps Cloudflare from doing this to the rest of Jellyfin's web app too.\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.2/doomsday_2.0.2.0.zip",
-        "checksum": "8542c64249f90e91f866d9c203be5616",
-        "timestamp": "2026-12-08T02:39:24Z"
+        "checksum": "30e87b054b3b03ed5699858488f8222c",
+        "timestamp": "2026-12-08T02:40:10Z"
       },
       {
         "version": "2.0.1.0",
